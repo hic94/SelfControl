@@ -23,6 +23,6 @@ class AboutFragment : Fragment() {
 
         webView = view.findViewById(R.id.webView)
 
-        webView.loadUrl("https://github.com/cp110/SelfControl")
+        webView.loadUrl("https://github.com/hic94/SelfControl")
     }
 }
